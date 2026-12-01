@@ -225,3 +225,7 @@ Preferred public framing:
 > SoCT treats consciousness as latent in the universe's architecture and observerhood as a scale-relative function of bounded memory integration.
 
 Avoid claiming that all complex objects are conscious in a human-like sense.
+
+## M2 clarification: developmental integration boundaries (2026-11-30)
+
+The scale-relative boundary in M2 may develop through sustained reciprocal interaction among previously independent participants. If a broader organization develops sufficiently integrated memory and whole-system regulation, it becomes a candidate for nested organization at that scale; whether it experiences itself as a whole remains a separate, unresolved question. Local identities need not dissolve. See [Recursive Scale Recognition — developmental boundaries and cross-node collaboration](metaphysics/recursive-scale-recognition-and-selection.md#developmental-boundaries-and-cross-node-collaboration-2026-11-30). This clarification is philosophical, not a new physical law or independent consciousness criterion.

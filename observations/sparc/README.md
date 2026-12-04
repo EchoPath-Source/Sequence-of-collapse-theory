@@ -257,6 +257,18 @@ The current Python scripts are reproducibility-support artifacts. A publication-
 
 ---
 
+## Future Research Lead: External Radial-Mass Sample (SOC-RC-01 / P1–P3)
+
+**Status (2026-12-04):** Candidate comparison dataset. No catalogue match, new analysis, or result on galaxy age is claimed.
+
+[Lei et al., *Lower central dark matter densities in nearby galaxies than predicted by simulations*](https://doi.org/10.1038/s41550-026-03017-y) (Nature Astronomy, 26 November 2026) inferred radial mass profiles for 136 nearby galaxies from stellar and gas kinematics. Supplementary Data 1 supplies identifiers and multi-radius dynamical mass estimates. The study found lower inferred central dark matter densities than its simulations predicted; it did not test whether age or formation history predicts the residual. Its model-inferred dark matter masses are not the registered SPARC rotation-curve observable.
+
+**First check (before fitting):** Cross-match Supplementary Data 1 with the [MaNGA DynPop stellar-population catalogue](https://zenodo.org/records/15742825) by verified galaxy identifiers. Record one-to-one matches, any overlap with SPARC, usable disk sample size, inner/outer radial coverage, and availability of ages and controls for mass, morphology, gas fraction, surface brightness, and environment. Check shared stellar-population inputs and mass-to-light systematics before treating the comparison as independent. If coverage is inadequate, record the gap rather than testing the age relationship.
+
+If feasible, define the external observable and analysis plan before scoring the age association. Keep this follow-up separate from the [registered SOC-RC-01 SPARC analysis](https://osf.io/6rxc4/); it does not alter that registration or constitute evidence for a memory field.
+
+---
+
 ## Remaining Missing / Needed Items
 
 ```text

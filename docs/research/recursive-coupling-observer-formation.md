@@ -518,3 +518,20 @@ The central testable proposition is:
 > **Observer formation may be usefully characterized by the point at which accessible records of prior internal-external coupling become causal inputs to the generation of future coupling.**
 
 This proposition is intended to be tested, not assumed.
+
+## External literature crosswalk — relational computation and historical organization (2026-12-06)
+
+**Status:** literature-grounded research hypothesis; no modification to the operational RCOF criterion, registered controls, or claim level.
+
+External source reviewed: [Bill Giannakopoulos, *Are the Problem and the Computation Machine One and the Same? The Implication for P vs NP* (2026-12-05)](https://medium.com/@bill.giannakopoulos/are-the-problem-and-the-computation-machine-one-and-the-same-the-implication-for-p-vs-np-a1e29a8ef558). Treat the essay as a conceptual synthesis, not a proof, implementation, licensed training corpus or validation of our architecture. Its distinction between discovering relationships and subsequently using established relationships motivates a functional question for RCOF: can a retained, causally accessible organization reduce the work of subsequent coupling transformations, rather than merely record the past?
+
+Independent antecedents:
+- [Tero, Kobayashi & Nakagaki (2007), *A mathematical model for adaptive transport network in path finding by true slime mold*, J. Theor. Biol. 244:553–564](https://doi.org/10.1016/j.jtbi.2006.07.015) models feedback between flux and tube thickness in an adaptive biological transport network; it offers a bounded mechanism example, not evidence of a universal collapse law.
+- [Rinaldo et al. (2014), *Evolution and selection of river networks: Statics, dynamics, and complexity*, PNAS 111:2417–2424](https://doi.org/10.1073/pnas.1322700111) studies the selection and evolution of drainage networks; previous morphology constrains later flow. Do not equate hydraulic descent, biological adaptation and quantum state reduction.
+- [Cadoli, Donini, Liberatore & Schaerf (2002), *Preprocessing of Intractable Problems*, Information and Computation 176:89–120](https://doi.org/10.1006/inco.2001.3043) distinguishes offline preprocessing of a stable input component from online queries and establishes limitations for compilability of hard problems.
+- [Bennett (1988), *Logical Depth and Physical Complexity*](https://www.cs.ucdavis.edu/~doty/papers/LogicalDepthAndPhysicalComplexity.pdf) formalizes a notion of computational depth: a concise description can have a costly generative history. Depth is not the same as a compression ratio, consciousness or a demonstrated computational advantage.
+- [Di Ventra & Traversa (2018), *Memcomputing: Leveraging memory and physics to compute efficiently*](https://doi.org/10.1063/1.5026506) explores nonlinear memory-bearing dynamical systems for constraint computation; this is precedent for testing functional memory, not independent confirmation of SoCT.
+
+**Candidate prediction:** on a defined repeated or structurally related task distribution, a history-conditioned representation may reduce total prospective work at matched outcome fidelity relative to a capacity-matched history-free representation and strong conventional memory controls. Distinguish retained records, causal access to records, integration, and actual improvement. Test chronological held-out tasks, changed or unrelated conditions, equal information/resource budgets, retrieval-only and shuffled/ablated-history controls. Record initialization, updates, validation and recovery costs; report negative transfer and failure, not just successful trajectories. A break-even comparison is workload-specific, not a universal integration threshold.
+
+This is a possible operational consequence of recursively conditioned organization, not an additional observer criterion. Neither empirical amortization nor a physical analogy establishes P = NP or P ≠ NP, objective quantum collapse, subjective experience, or a common mathematical law across scales. Any added formal prediction requires separate protocol and independent validation; no change to SIM-RC01.

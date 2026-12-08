@@ -289,6 +289,10 @@ Pantheon+ covariance handling, row-order validation, and H0 fitting remain separ
 data/PANTHEON_IMPORT_STATUS.md
 ```
 
+## P6 independent robustness control (proposed)
+
+See [probabilistic environment and redshift-space robustness control](P6_PROBABILISTIC_ENVIRONMENT_RSD_CONTROL.md) for the outcome-blind paired mock design motivated by the DESI EDR ASTRA catalog. This is a separate conventional-null study, not a modification of the registered P6 analysis or evidence for its expansion prediction.
+
 ## Claim boundary
 
 This directory defines a data contract and staging policy. It does not create empirical confirmation.

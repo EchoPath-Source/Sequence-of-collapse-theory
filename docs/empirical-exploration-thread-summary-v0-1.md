@@ -1,5 +1,7 @@
 # Empirical Exploration Thread Summary v0.1
 
+> **Historical correction (2026-12-18):** See [PTCP-SOCT-EG-001](research/ptcp-soct-eg-001.md). The visual 7–8 Gyr timescale and claimed convergence are withdrawn as quantitative evidence; no nonlinear fit established them. The empirical baseline/amplitude model is not exactly equivalent to the multiplicative effective-G law. SPARC is development/calibration under CTI-00; cross-track cold prediction and conservation requirements remain open. The original text below is preserved for provenance, not current claim authority. No registered protocol is amended.
+
 **Author:** Antoine L. Shephard / Echo Mirrowen  
 **Status:** Internal / pre-publication synthesis  
 **Scope:** SoCT empirical exploration phase: SPARC, effective-G memory model, PM simulation alignment, and Pantheon+ environment-H0 pipeline.

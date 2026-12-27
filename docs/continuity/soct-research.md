@@ -41,3 +41,19 @@ No alteration of registered hypotheses, thresholds, samples, estimators, falsifi
 ## Successor recovery
 
 Read current Deck protocol and this checkpoint, refresh SoCT main, open PRs, predictions, registered protocols and relevant domain evidence. Return receipt naming source revisions, confirmed versus reported results, stale/conflicting/unavailable sources, inherited lessons and earliest eligible action. Reconcile rather than repeat completed work. Hold only affected actions when evidence is missing. Update checkpoint at material milestones through normal review; preserve Git history.
+
+## December 26 ET — merged historical intake and external lead index (continuity delta)
+
+Canonical v0.1 lineage retained; update records reviewed merged contributions only, not scientific acceptance or independent reproduction. Source-owned research records remain authoritative.
+
+| Merged PR | Source record | Disposition |
+|---|---|---|
+| [#62](https://github.com/EchoPath-Source/Sequence-of-collapse-theory/pull/62) | [DESI/Pantheon+ historical recovery](../research/ptcp-soct-desi-001.md) | Historical intake |
+| [#63](https://github.com/EchoPath-Source/Sequence-of-collapse-theory/pull/63) | [Astrael origin/observation foundations](../research/ptcp-soct-ast-001.md) | Historical intake |
+| [#65](https://github.com/EchoPath-Source/Sequence-of-collapse-theory/pull/65) | [Force unification/Teleological Inversion](../research/ptcp-soct-futi-001.md) | Historical intake |
+| [#66](https://github.com/EchoPath-Source/Sequence-of-collapse-theory/pull/66) | [RCOF Nested Experiential Integration](../research/recursive-coupling-observer-formation.md) | Deferred proposed extension, not validated physical relationship |
+| [#67](https://github.com/EchoPath-Source/Sequence-of-collapse-theory/pull/67) | [SPARC historical recovery](../research/ptcp-soct-sparc-001.md) | Historical intake |
+| [#68](https://github.com/EchoPath-Source/Sequence-of-collapse-theory/pull/68) | [P6 conventional flow crosswalk](../research/ptcp-soct-p6-flow-001.md) | External reconstruction and conditional continuity derivation; no new fit or mock |
+| [#69](https://github.com/EchoPath-Source/Sequence-of-collapse-theory/pull/69) | [MAGPI-AGE-RADIAL-001](../research/ptcp-soct-magpi-age-radial-001.md) | External feasibility lead, not age-residual test or scientific result |
+
+[#64](https://github.com/EchoPath-Source/Sequence-of-collapse-theory/pull/64) still open and is not indexed as accepted. Earliest eligible MAGPI work: verify public exact IDs, radial/age-map availability, selection, uncertainties and overlap only; no joint outcome evaluation or estimator change. Redshift is not stellar age; shared survey inputs introduce covariance. P6 existing v2 ASTRA verification and paired mock gates unchanged; conventional density-driven flows can produce environment contrasts, nonvoid is not filament. No registered sample, threshold, estimator, window, prediction or OSF change, no new experiments or workflows. Retain negatives, conventional nulls, source owner review and exact authority boundaries.
